@@ -40,6 +40,7 @@ module traffic_light_tb;
 
     // Generate a 10 Hz clock.
     // Each complete clock cycle lasts 100 milliseconds.
+    
     initial begin
         clk = 1'b0;
         forever #50 clk = ~clk;
@@ -100,6 +101,9 @@ module traffic_light_tb;
     // Main test procedure
     initial begin
 
+        $dumpfile("traffic_light_controller.vcd");
+        $dumpvars(0, traffic_light_tb);
+        
         errors = 0;
         reset = 1'b1;
 
