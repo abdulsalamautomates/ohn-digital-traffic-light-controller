@@ -131,7 +131,7 @@ The simulation completed successfully and produced:
 2. Select Verilog as the design language.
 3. Select Icarus Verilog as the simulator.
 4. Copy the contents of `rtl/traffic_light_controller.v` into the Design section.
-5. Copy the contents of `tb/traffic_light_tb.v` into the Testbench section.
+5. Copy the contents of `rtl/tb/traffic_light_tb.v` into the Testbench section.
 6. Enable waveform generation if required.
 7. Run the simulation.
 8. Inspect the simulation output and waveforms using EPWave.
