@@ -11,6 +11,30 @@ The controller operates through four predefined states, using a clock-driven cou
 
 The system uses a Moore Finite State Machine, meaning that the traffic light outputs depend only on the current state.
 
+## Problem Statement
+
+The project involves designing a digital traffic light controller
+for a two-road intersection consisting of Road A and Road B.
+
+The controller must regulate traffic movement using predefined
+Red, Yellow and Green signal sequences while ensuring that both
+roads never display Green simultaneously.
+
+The system must operate continuously using a four-state
+Finite State Machine and a clock-driven counter-based
+timing mechanism.
+
+## System Requirements
+
+1. Control traffic signals for two intersecting roads.
+2. Provide independent Red, Yellow and Green outputs for each road.
+3. Prevent both roads from displaying Green simultaneously.
+4. Ensure Yellow is displayed before a road changes from Green to Red.
+5. Display Red on the opposing road whenever another road is Green.
+6. Repeat the predefined four-state sequence continuously.
+7. Implement the controller using a Finite State Machine.
+8. Use a clock and counter-based timing mechanism.
+
 ## 2. System Inputs and Outputs
 
 ### Inputs
