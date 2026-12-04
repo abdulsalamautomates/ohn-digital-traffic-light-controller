@@ -71,24 +71,27 @@ A smaller clock frequency is configured during simulation to accelerate verifica
 
 ## 5. Project Structure
 
+
 ```text
 ohn-digital-traffic-light-controller/
 │
 ├── README.md
 │
 ├── rtl/
-│   └── traffic_light_controller.v
-│
-├── tb/
-│   └── traffic_light_tb.v
+│   ├── traffic_light_controller.v
+│   └── tb/
+│       └── traffic_light_tb.v
 │
 ├── docs/
 │   ├── research.md
 │   ├── design.md
-│   └── verification.md
+│   ├── verification.md
+│   └── challenges.md
 │
 └── simulation/
     └── waveform.png
+```
+
 ```
 
 ## 6. Tools and Technologies
