@@ -38,6 +38,23 @@ module traffic_light_tb;
         .b_green(b_green)
     );
 
+    // Monitor FSM state transitions
+    always @(dut.state) begin
+
+        if (dut.state === 2'b00)
+            $display("Time %0t: S1 - Road A GREEN, Road B RED", $time);
+
+        else if (dut.state === 2'b01)
+            $display("Time %0t: S2 - Road A YELLOW, Road B RED", $time);
+
+        else if (dut.state === 2'b10)
+            $display("Time %0t: S3 - Road A RED, Road B GREEN", $time);
+
+        else if (dut.state === 2'b11)
+            $display("Time %0t: S4 - Road A RED, Road B YELLOW", $time);
+
+    end
+    
     // Generate a 10 Hz clock.
     // Each complete clock cycle lasts 100 milliseconds.
     
@@ -143,6 +160,24 @@ module traffic_light_tb;
         @(negedge clk);
         $display("Testing return to State 1...");
         check_state(6'b001100, 100);
+
+        // Verify a second complete cycle
+
+@(negedge clk);
+$display("Second cycle: Testing State 2...");
+check_state(6'b010100, 30);
+
+@(negedge clk);
+$display("Second cycle: Testing State 3...");
+check_state(6'b100001, 100);
+
+@(negedge clk);
+$display("Second cycle: Testing State 4...");
+check_state(6'b100010, 30);
+
+@(negedge clk);
+$display("Second cycle: Testing return to State 1...");
+check_state(6'b001100, 100);
 
         // Display final verification result
         $display("-----------------------------------");
