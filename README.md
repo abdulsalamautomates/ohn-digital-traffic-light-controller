@@ -71,7 +71,6 @@ A smaller clock frequency is configured during simulation to accelerate verifica
 
 ## 5. Project Structure
 
-
 ```text
 ohn-digital-traffic-light-controller/
 │
@@ -91,9 +90,6 @@ ohn-digital-traffic-light-controller/
 └── simulation/
     └── waveform.png
 ```
-
-```
-
 ## 6. Tools and Technologies
 
 | Tool | Purpose |
