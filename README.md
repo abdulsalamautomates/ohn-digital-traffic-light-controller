@@ -106,17 +106,18 @@ ohn-digital-traffic-light-controller/
 
 The design was simulated using EDA Playground with Icarus Verilog.
 
-A dedicated Verilog testbench was developed to:
+An improved self-checking testbench was developed to:
 
 - Generate the input clock signal.
 - Initialise the controller using reset.
 - Verify the four traffic light states.
-- Check the traffic signal sequence.
-- Verify the Green-light safety condition.
-- Check the configured state durations.
+- Monitor FSM state transitions.
+- Verify the traffic signal sequence over two complete cycles.
+- Check the Green-light safety condition.
+- Verify the configured state durations.
 - Confirm that the controller returns to its initial state.
 
-The simulation completed successfully and produced the following result:
+The simulation completed successfully and produced:
 
 **ALL TESTS PASSED!**
 
@@ -139,9 +140,10 @@ The simulation completed successfully and produced the following result:
 
 Additional technical documentation is available in the `docs/` directory:
 
-- `research.md`: Research on FSMs, clock signals and counter-based timing.
+- `research.md`: Research on FSMs, Moore and Mealy machines, clocks and counter-based timing.
 - `design.md`: System architecture, FSM states, transition table and timing mechanism.
 - `verification.md`: Simulation methodology, test cases and verification results.
+- `challenges.md`: Challenges encountered during development and how they were addressed.
 
 ## 10. Project Scope and Limitations
 
