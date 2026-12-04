@@ -110,31 +110,4 @@ The improved testbench provided additional verification through FSM transition l
 
 The successful simulation results provide evidence that the controller operates according to the specified requirements under the tested simulation conditions.
 
-
-## 7. Waveform Analysis
-
-Waveform recording was enabled in the Verilog testbench using the `$dumpfile` and `$dumpvars` system tasks.
-
-The generated waveform data can be inspected using EPWave.
-
-The following signals are relevant to the waveform analysis:
-
-- Clock and reset signals.
-- FSM state register.
-- Timing counter.
-- Road A Red, Yellow and Green outputs.
-- Road B Red, Yellow and Green outputs.
-
-The waveform is used to observe the relationship between the clock, counter, FSM state transitions and traffic light outputs.
-
-### Simulation Waveform
-
-![Traffic Light Controller Simulation Waveform](../simulation/waveform.png)
-
-## 8. Conclusion
-
-The simulation and verification process demonstrated that the implemented traffic light controller follows the specified four-state operating sequence.
-
-The implemented testbench reported that all tests passed, including the expected traffic signal outputs, configured state durations, Green-light safety condition and return to the initial state.
-
 The results provide evidence that the proposed FSM-based design operates according to the project requirements under the tested simulation conditions.
